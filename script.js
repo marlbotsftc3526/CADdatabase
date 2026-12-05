@@ -657,7 +657,21 @@ const projectsData = [
         links: [
             { text: 'Onshape', url: 'https://cad.onshape.com/documents/c1e442ac6f370555984182d5/w/18917fa871bbc603bc7e6d36/e/ca72e1a1b4724fb84b28cdd3', icon: 'fas fa-cube' }
             ]
-    }
+    },
+{
+         id: 48,
+        title: 'Decode Robot',
+        teamName: 'Soft Hoarders',
+        teamNumber: '12560',
+        program: 'FTC',
+        season: '25-26',
+        country: 'Romania',
+        description: ' ',
+        tags: ["Decode"],
+        links: [
+            { text: 'Google Drive', url: 'https://drive.google.com/file/d/1N6GtV8Osm5Wggn5FikpJVWRLwxSKAMaX/view?usp=sharing', icon: 'fas fa-cube' }
+            ]
+             }
     
 ];
 
